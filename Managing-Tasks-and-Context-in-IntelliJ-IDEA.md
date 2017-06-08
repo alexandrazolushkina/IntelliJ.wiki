@@ -1,35 +1,18 @@
-# Managing Tasks and Context in IntelliJ IDEA
+# Viewing Task Description
 
-* [Tasks in IntelliJ](https://github.com/alexandrazolushkina/IntelliJ/wiki/_new#tasks-in-intellij-idea)
-* Opening and Creating Tasks
-* Switching Between Tasks
-* Viewing Description of Tasks
-* Saving and Clearing Contexts
-* Switching Between Contexts
-* Deleting Tasks
+When you are choosing a task to switch to, the list in the **Switch to** task pop-up window shows only IDs of tasks and their summaries. This information is not always sufficient, because it reflects neither the steps that lead to the problem nor the related discussion.
 
-## Tasks in IntelliJ IDEA
+You can learn more about your current task in two ways.
 
-When you work on a project, you can organize your work in smaller tasks that you need to complete. These can be tasks coming from your issue tracker, or tasks that you set yourself. A task always has a name, or an ID.  
+* View the description of a task in a pop-up window:
 
-Each task may have a number of files opened in the editor that are linked with this task. In IntelliJ IDEA, this set of files is called context. 
+  From the main menu, select **Tools** > **Tasks & Contexts** > **Show '_task ID_' Description**.
 
-If you need to switch to another task within the same project, you can simply save the task you are working on together with its context to return to it later and continue you work. The next time you open the task, IntelliJ IDEA will restore all tabs and layout just the way you left it. 
+* Open a task in the browser and view both the issue description and all the comments on it:
 
-A _task_ is an activity that you perform in IntelliJ IDEA. 
+  From the main menu, select **Tools** > **Tasks & Contexts** > **Open '_task ID_' in Browser**. 
 
-_Context_ is a set of files or tabs you need to work on a task. 
+***
+See next: Deleting Tasks
 
-In IntelliJ IDEA, there two types of tasks:
-
-* Tasks that were originally created in IntelliJ IDEA. These are local tasks.
-* Tasks that were loaded to IntelliJ IDEA from your issue tracker. These are tracker tasks.
-Tracker tasks are linked with the corresponding issues in your issue tracker. It allows you to monitor and update them directly form IntelliJ IDEA. 
-
-If you have at least one crated task of either type, a special drop-down list on the toolbar becomes available. This list is called _tasks combo_. As long as you have no created tasks, the tasks combo will be hidden. 
-
-Use the tasks combo to navigate and manage your tasks. 
-
-On the picture below, the tasks combo is marked with a red arrow. 
-
-![](https://github.com/alexandrazolushkina/IntelliJ/blob/master/task_list.png)
+Go back to: [Switching Between Tasks](https://github.com/alexandrazolushkina/IntelliJ/blob/master/switch_tasks.md#switching-between-tasks)
