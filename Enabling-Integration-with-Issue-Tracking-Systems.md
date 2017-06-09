@@ -70,3 +70,18 @@ Click ****Test**** to make sure connection details are correct.<br>
 
 ![](https://github.com/alexandrazolushkina/IntelliJ/blob/master/server_settings.png)
 
+> Здесь должно быть описание подключения к другим баг-трекерам, или описание отличий при подключении т.к. в каждом случае настройки отличаются.
+
+4.	(Optionally) Configure synchronization parameter between IntelliJ IDEA and your issue tracking system. 
+This will force IntelliJ IDEA to connect to your issue tracking system according to the specified frequency and refresh cached issues. 
+a.	Open the Settings dialog. 
+To do so, navigate to File > Settings, or click the   icon on the toolbar.
+b.	Select Tasks from the menu on the left.
+c.	Select the Enable issue cache check box and specify the synchronization frequency and the cache size.
+When you need to switch to a task, the up-to-date information will be already at your disposal, so you do not need to wait until IntelliJ IDEA establishes connection with the tracker and retrieves the information.
+
+
+> **This configuration is especially recommended when working with rather "slow" issue tracking systems.** 
+
+
+
