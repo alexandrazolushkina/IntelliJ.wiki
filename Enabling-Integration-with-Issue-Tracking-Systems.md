@@ -83,5 +83,7 @@ When you need to switch to a task, the up-to-date information will be already at
 
 > **This configuration is especially recommended when working with rather "slow" issue tracking systems.** 
 
+[IMG]
 
+After connection between IntelliJ IDEA and your issue tracker is established, you can start viewing and updating issues from the IntelliJ IDEA interface. 
 
