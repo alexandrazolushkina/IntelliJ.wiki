@@ -18,12 +18,10 @@ When you are choosing a task to switch to, the list in the **Switch to** task po
 
 You can learn more about your current task in two ways.
 
-* View the description of a task in a pop-up window:
-
+* View the description of a task in a pop-up window:<br>
   From the main menu, select **Tools** > **Tasks & Contexts** > **Show '_task ID_' Description**.
 
-* Open a task in the browser and view both the issue description and all the comments on it:
-
+* Open a task in the browser and view both the issue description and all the comments on it:<br>
   From the main menu, select **Tools** > **Tasks & Contexts** > **Open '_task ID_' in Browser**. 
   
 ***
