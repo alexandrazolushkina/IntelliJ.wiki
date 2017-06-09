@@ -1,0 +1,17 @@
+## Tasks and Contexts in IntelliJ IDEA
+
+When you work on a project, you can organize your work in smaller tasks that you need to complete. These can be tasks coming from your issue tracker, or tasks that you set yourself. A task always has a name, or an ID.  
+
+Each task may have a number of files opened in the editor that are linked with this task. In IntelliJ IDEA, this set of files is called _context_. 
+
+If you need to switch to another task within the same project, you can simply save the task you are working on together with its context to return to it later and continue you work. The next time you open the task, IntelliJ IDEA will restore all tabs and layout just the way you left it. 
+
+A _task_ is an activity that you perform in IntelliJ IDEA. 
+
+_Context_ is a set of files or tabs you need to work on a task. 
+
+In IntelliJ IDEA, there two types of tasks:
+
+* Tasks that were originally created in IntelliJ IDEA. These are local tasks.
+* Tasks that were loaded to IntelliJ IDEA from your issue tracker. These are tracker tasks.
+Tracker tasks are linked with the corresponding issues in your issue tracker. It allows you to monitor and update them directly form IntelliJ IDEA. 
