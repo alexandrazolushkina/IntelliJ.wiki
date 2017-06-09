@@ -15,3 +15,5 @@ In IntelliJ IDEA, there two types of tasks:
 * Tasks that were originally created in IntelliJ IDEA. These are local tasks.
 * Tasks that were loaded to IntelliJ IDEA from your issue tracker. These are tracker tasks.
 Tracker tasks are linked with the corresponding issues in your issue tracker. It allows you to monitor and update them directly form IntelliJ IDEA. 
+
+Learn how to connect IntelliJ IDEA to your issue tracker account.
