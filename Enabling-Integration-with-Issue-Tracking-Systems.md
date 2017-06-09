@@ -59,14 +59,14 @@ To enable integration with an issue tracking system:
 
    Each issue tracker may require its own set of data to establish a connection. Here is an example for the YouTrack     tracker:
  
-    a) Enter the URL address of your issue tracking server.<br>
-    b) Specify your issue tracker account credentials. These credentials will be different for different issue tracking systems.<br>
-    c) To allow access to the specified server for other members of your team, select the Share URL check box.<br> 
-    d) (Optionally) If you want to access the server via proxy, select the Use proxy check box and specify the proxy settings.<br>
-    For more information on how to configure proxy, refer to HTTP Proxy. (https://www.jetbrains.com/help/idea/2017.1/http-proxy.html)<br>
-    e) In the Search filed, you can specify rules according to which IDEA will choose which issues to display.<br>
-    f) Click Test to make sure connection details are correct.<br>
-    g) Click Apply to save the settings or Cancel to discard them.
+    ****Server URL**** — enter the URL address of your issue tracking server.<br>
+    ****Usermame**** and ****Password**** — specify your issue tracker account credentials. These credentials will be different for different issue tracking systems.<br>
+    ****Share URL**** — select the Share URL check box to allow access to the specified server for other members of your team.<br>
+    ****Search**** — specify rules according to which IDEA will choose which issues to display.<br>
+    ****Use proxy**** — (optionally) select this check box and specify the proxy if you want to access the server via proxy.<br>
+    For more information on how to configure proxy, refer to HTTP Proxy . (https://www.jetbrains.com/help/idea/2017.1/http-proxy.html)<br> 
+
+Click ****Test**** to make sure connection details are correct.<br>
 
 ![](https://github.com/alexandrazolushkina/IntelliJ/blob/master/server_settings.png)
 
