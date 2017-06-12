@@ -73,14 +73,15 @@ To enable integration with an issue tracking system:
 
 > _Sasha's comment: Here must be a description of how to connect to other trackers, 'cause required connection details differ for different trackers. In addition, here must be an example for any generic tracker._ 
 
-4. (Optionally) Configure synchronization parameter between IntelliJ IDEA and your issue tracking system. 
+### Synchronizing IDEA and your Issue Tracker
 
-    a) Open the **Settings** dialog. <br>
-    To do so, navigate to **File** > **Settings**, or click the ![](https://github.com/alexandrazolushkina/IntelliJ/blob/master/icon.png) icon on the toolbar.<br>
-    b) Select **Tasks** from the menu on the left.<br>
-    c) Select the **Enable issue cache** check box and specify cache settings.
+Optionally, you can configure synchronization parameters between IntelliJ IDEA and your issue tracking system. 
 
 This will force IntelliJ IDEA to connect to your issue tracking system according to the specified frequency and refresh cached issues.
+1. Open the **Settings** dialog. <br>
+    To do so, navigate to **File** > **Settings**, or click the ![](https://github.com/alexandrazolushkina/IntelliJ/blob/master/icon.png) icon on the toolbar.<br>
+2. Select **Tasks** from the menu on the left.<br>
+3. Select the **Enable issue cache** check box and specify cache settings.
 
 When you need to switch to a task, the up-to-date information will be already at your disposal, so you do not need to wait until IntelliJ IDEA establishes connection with the tracker and retrieves the information.
 
