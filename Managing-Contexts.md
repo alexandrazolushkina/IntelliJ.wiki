@@ -1,4 +1,4 @@
-# Saving and Clearing Contexts
+## Saving and Clearing Contexts
 
 With IntelliJ IDEA, you can save and clear contexts without associating them with specific tasks. 
 To manage the current context independently from a task, do one of the following:
@@ -6,7 +6,7 @@ To manage the current context independently from a task, do one of the following
 * To save the current context, choose **Tools** > **Tasks & Contexts** > **Save Context** on the main menu.
 * To clear the current context without loading another one, choose **Tools** > **Tasks & Contexts** > **Clear Context** on the main menu.
 
-# Switching Between Contexts
+## Switching Between Contexts
 
 With IntelliJ IDEA, you can switch between contexts that are not associated with specific tasks.
 
